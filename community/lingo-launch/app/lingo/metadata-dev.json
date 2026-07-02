@@ -1,0 +1,120 @@
+{
+  "entries": {
+    "d8363e025ae5": {
+      "type": "content",
+      "sourceText": "“{expression0}”",
+      "context": {
+        "componentName": "SectionRenderer",
+        "filePath": "components/SectionRenderer.tsx"
+      },
+      "hash": "d8363e025ae5",
+      "location": {
+        "filePath": "components/SectionRenderer.tsx",
+        "line": 114,
+        "column": 12
+      }
+    },
+    "ee14b3b97caf": {
+      "type": "content",
+      "sourceText": "Loading...",
+      "context": {
+        "componentName": "PreviewPage",
+        "filePath": "preview/[pageId]/page.tsx"
+      },
+      "hash": "ee14b3b97caf",
+      "location": {
+        "filePath": "preview/[pageId]/page.tsx",
+        "line": 34,
+        "column": 8
+      }
+    },
+    "675a0f117671": {
+      "type": "content",
+      "sourceText": "Back to Editor",
+      "context": {
+        "componentName": "PreviewPage",
+        "filePath": "preview/[pageId]/page.tsx"
+      },
+      "hash": "675a0f117671",
+      "location": {
+        "filePath": "preview/[pageId]/page.tsx",
+        "line": 45,
+        "column": 12
+      }
+    },
+    "5544734abda5": {
+      "type": "content",
+      "sourceText": "|",
+      "context": {
+        "componentName": "PreviewPage",
+        "filePath": "preview/[pageId]/page.tsx"
+      },
+      "hash": "5544734abda5",
+      "location": {
+        "filePath": "preview/[pageId]/page.tsx",
+        "line": 52,
+        "column": 12
+      }
+    },
+    "ffc6fee03a8b": {
+      "type": "content",
+      "sourceText": "Switch language in the navbar to see translations",
+      "context": {
+        "componentName": "PreviewPage",
+        "filePath": "preview/[pageId]/page.tsx"
+      },
+      "hash": "ffc6fee03a8b",
+      "location": {
+        "filePath": "preview/[pageId]/page.tsx",
+        "line": 61,
+        "column": 12
+      }
+    },
+    "b965a0b3483f": {
+      "type": "content",
+      "sourceText": "Edit",
+      "context": {
+        "componentName": "PreviewPage",
+        "filePath": "preview/[pageId]/page.tsx"
+      },
+      "hash": "b965a0b3483f",
+      "location": {
+        "filePath": "preview/[pageId]/page.tsx",
+        "line": 64,
+        "column": 12
+      }
+    },
+    "59550601d953": {
+      "type": "content",
+      "sourceText": "This page has no sections yet.",
+      "context": {
+        "componentName": "PreviewPage",
+        "filePath": "preview/[pageId]/page.tsx"
+      },
+      "hash": "59550601d953",
+      "location": {
+        "filePath": "preview/[pageId]/page.tsx",
+        "line": 79,
+        "column": 12
+      }
+    },
+    "fcf64e56ff97": {
+      "type": "content",
+      "sourceText": "Add some content",
+      "context": {
+        "componentName": "PreviewPage",
+        "filePath": "preview/[pageId]/page.tsx"
+      },
+      "hash": "fcf64e56ff97",
+      "location": {
+        "filePath": "preview/[pageId]/page.tsx",
+        "line": 82,
+        "column": 12
+      }
+    }
+  },
+  "stats": {
+    "totalEntries": 8,
+    "lastUpdated": "2026-02-20T21:21:39.777Z"
+  }
+}

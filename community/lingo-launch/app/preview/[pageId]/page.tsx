@@ -7,11 +7,14 @@ import { ArrowLeft, Pencil, Globe } from "lucide-react";
 import { getPage } from "@/app/lib/storage";
 import type { SitePage } from "@/app/lib/storage";
 import SectionRenderer from "@/app/components/SectionRenderer";
+import { useLingoContext } from "@lingo.dev/compiler/react";
 
 export default function PreviewPage() {
   const params = useParams();
   const router = useRouter();
   const pageId = params.pageId as string;
+  // @ts-ignore
+  const { t: translate } = useLingoContext() as any;
   const [page, setPage] = useState<SitePage | null>(null);
   const [mounted, setMounted] = useState(false);
 
@@ -50,7 +53,7 @@ export default function PreviewPage() {
             <div className="flex items-center gap-1.5">
               <Globe className="h-4 w-4 text-chart-2" />
               <span className="text-sm font-medium text-foreground">
-                {page.title}
+                {translate(page.title)}
               </span>
             </div>
           </div>

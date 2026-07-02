@@ -6,10 +6,10 @@ export default async function (): Promise<NextConfig> {
   return await withLingo(nextConfig, {
     sourceRoot: "./app",
     sourceLocale: "en",
-    targetLocales: ["es", "de", "fr"],
+    targetLocales: ["es", "de", "fr", "hi"],
     models: "lingo.dev",
     dev: {
-      usePseudotranslator: true, // Fake translations for development
+      usePseudotranslator: false, // Fake translations for development
     },
   })
 }

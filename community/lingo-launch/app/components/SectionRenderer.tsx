@@ -1,13 +1,12 @@
 import type { PageSection } from '@/app/lib/storage';
 import { Zap, Shield, Sparkles, Star } from 'lucide-react';
 import { useLingoContext } from '@lingo.dev/compiler/react';
-import { useLingo, useLingoLocale } from 'lingo.dev/react-client';
 
 const featureIcons = [Zap, Shield, Sparkles];
 
 export default function SectionRenderer({ section }: { section: PageSection }) {
   // @ts-ignore - Assuming t exists on context or casting to any if mostly checking runtime
-  const { t: translate } = useLingoContext()
+  const { t: translate } = useLingoContext() as any;
   const { type, content } = section;
 
   switch (type) {
@@ -17,14 +16,14 @@ export default function SectionRenderer({ section }: { section: PageSection }) {
           <div className="absolute inset-0 bg-gradient-to-br from-chart-2/10 via-transparent to-chart-5/10" />
           <div className="relative max-w-3xl mx-auto">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-foreground leading-tight mb-6">
-              {content.heading}
+              {translate(content.heading)}
             </h1>
             <p className="text-lg sm:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
-              {content.subheading}
+              {translate(content.subheading)}
             </p>
             {content.buttonText && (
               <button className="bg-primary text-primary-foreground px-8 py-3 rounded-lg text-lg font-semibold hover:opacity-90 transition-opacity shadow-lg">
-                {content.buttonText}
+                {translate(content.buttonText)}
               </button>
             )}
           </div>
@@ -43,7 +42,7 @@ export default function SectionRenderer({ section }: { section: PageSection }) {
           <div className="max-w-5xl mx-auto">
             {content.heading && (
               <h2 className="text-3xl sm:text-4xl font-bold text-foreground text-center mb-12">
-                {content.heading}
+                {translate(content.heading)}
               </h2>
             )}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -58,10 +57,10 @@ export default function SectionRenderer({ section }: { section: PageSection }) {
                       <Icon className="h-6 w-6 text-chart-2" />
                     </div>
                     <h3 className="text-lg font-semibold text-card-foreground mb-2">
-                      {feature.title}
+                      {translate(feature.title)}
                     </h3>
                     <p className="text-muted-foreground text-sm leading-relaxed">
-                      {feature.desc}
+                      {translate(feature.desc)}
                     </p>
                   </div>
                 );
@@ -78,11 +77,11 @@ export default function SectionRenderer({ section }: { section: PageSection }) {
           <div className="max-w-3xl mx-auto">
             {content.heading && (
               <h2 className="text-3xl font-bold text-foreground mb-6">
-                {content.heading}
+                {translate(content.heading)}
               </h2>
             )}
             <p className="text-muted-foreground leading-relaxed whitespace-pre-wrap">
-              {content.body}
+              {translate(content.body)}
             </p>
           </div>
         </section>
